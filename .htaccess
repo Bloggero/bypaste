@@ -1,0 +1,20 @@
+Options All -Indexes
+
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www.bypaste.net [NC]
+RewriteRule ^(.*)$ http://bypaste.net/$1 [L,R=301]
+
+RewriteEngine On
+RewriteRule ^([-a-zA-Z0-9_/]+)$ index.php?pagina=$1
+
+# DO NOT REMOVE THIS LINE AND THE LINES BELLOW SSL_REDIRECT:bypaste.net
+RewriteEngine on
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP_HOST} (www\.)?bypaste.net
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# DO NOT REMOVE THIS LINE AND THE LINES BELLOW SSL_REDIRECT:bypaste.net
+
+# DO NOT REMOVE THIS LINE AND THE LINES BELOW ERRORPAGEID:B7aQxsW67o
+ErrorDocument 404 /404.html
+# DO NOT REMOVE THIS LINE AND THE LINES ABOVE B7aQxsW67o:ERRORPAGEID
+

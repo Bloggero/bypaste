@@ -1,0 +1,251 @@
+	body{
+		background-color: #ECF0F1;
+
+	}
+	/*nav*/
+	nav{
+		background-color: #2980B9 !important;
+	}
+	nav a{
+		color: #ffffff !important;
+
+	}
+	.link-item-nav:hover{
+		background-color: #fb3640;
+	}
+
+	.sign-up:hover{
+		background-color: #fb3640;
+	}
+	.sign-in:hover{
+		background-color: #8cc246;
+	}
+
+	#nav-2{
+		background-color: #ffffff;
+	}
+	#nav-2 a{
+		text-decoration: none;
+		color: #000000;
+	}
+	#nav-2 a:hover{
+		color: #2980B9;
+	}
+
+	/*index*/
+	#hero-container{
+		height: 600px;
+		background-image: linear-gradient(165deg, #a5d9f4 0, #6cb4d8 50%, #1d90bd 100%);
+		border-bottom: 1px solid #bababa;
+	}
+
+	#hero-img{
+		margin-top: 3rem;
+		width: 100%;
+		max-width: 650px;
+	}
+
+	#hero-text{
+		margin-top: 6rem;
+	}
+
+	@media only screen and (max-width: 767px) {
+		#hero-text{
+			margin-top: 2rem;
+		}	 
+		#hero-img{
+			display: none;
+		}
+		#hero-container{
+			margin-bottom: -10rem;
+		}
+
+	}
+	#features{
+		padding-top: 2rem;
+		border-bottom: 1px solid #bababa;
+		background-image: radial-gradient(circle at 50% -20.71%, #ffe5bc 0, #f9e7bc 6.25%, #f3e9bc 12.5%, #edebbd 18.75%, #e7ecbf 25%, #e0eec1 31.25%, #daefc5 37.5%, #d3f1c9 43.75%, #cdf2cd 50%, #c7f3d2 56.25%, #c1f4d7 62.5%, #bcf5dd 68.75%, #b7f5e2 75%, #b3f5e8 81.25%, #aff5ee 87.5%, #adf5f4 93.75%, #acf5f9 100%);
+		
+	}
+	#statics{
+		background-color: #fff;
+		border-bottom: 1px solid #bababa;
+	}
+	#end{
+		background-image: url("../svg/wave.svg");
+		background-position: center;
+		background-repeat: no-repeat;
+		background-size: cover;
+
+	}
+	/*footer*/
+	footer{
+		background-color: #2980B9;
+
+	}
+	footer a{
+		color: #dddddd;
+		text-decoration: none;
+	}
+	footer a:hover{
+		color: #ffffff;
+	}
+
+	.footer-bar-2{
+		background-color: rgba(0, 0, 0, 0.2);
+		margin-top: 1rem;
+		margin-bottom: -1.5rem;
+	}
+	/* c-paste */
+	#c-paste{
+		background-color: #ffffff;
+		border: 1px solid #DDDDDD;
+	}
+	#paste-password{
+		background-color: #fff;
+		border-left: 1px  solid #bababa; 
+		border-right: 1px  solid #bababa; 
+		border-bottom: 1px  solid #bababa; 
+		border-top:  3px solid #2CABE3;
+	}
+	#img-user{
+		max-width: 5rem;
+	}
+	#img-user-paste{
+		max-width: 15rem;
+	}
+	#content-paste{
+		border-radius: 5px 5px 5px 5px;
+		-moz-border-radius: 5px 5px 5px 5px;
+		-webkit-border-radius: 5px 5px 5px 5px;
+		border: 1px solid #DDDDDD;
+	}
+	#shared-paste{
+		border-radius: 5px 5px 5px 5px;
+		-moz-border-radius: 5px 5px 5px 5px;
+		-webkit-border-radius: 5px 5px 5px 5px;
+		border: 1px solid #DDDDDD;
+	}
+	#title-paste{
+		background-color:rgb(96, 111, 118);
+		color: #fff;
+	}
+	#owner-user-paste{
+		max-width: 728px;
+		max-height: 300px;
+	}
+	#title-raw{
+		background-color:rgb(96, 111, 118);
+		color: #fff;
+	}
+	#data-raw{
+		padding: 0;
+	}
+	#copy-paste{
+		background-color:rgb(96, 111, 118);
+		color: #fff;
+	}
+	/* c-recient */
+	#item-archive{
+		border-bottom: 1px solid #bababa;
+		margin-bottom: 0.5rem;
+	}
+	#item-archive a{
+		text-decoration: none;
+		color: #233e8b;
+		
+	}
+	#item-archive a:hover{
+		color: #1eae98;
+	}
+	#content-archive{
+		border-top: 3px solid #2CABE3;
+	}
+	.fa-lock{
+		color:red;
+	}
+	.fa-robot{
+		color: #4285F4;
+	}
+	/* Login */
+
+	#login{
+		background-color: #fff;
+		border-left: 1px  solid #bababa; 
+		border-right: 1px  solid #bababa; 
+		border-bottom: 1px  solid #bababa; 
+		border-top:  3px solid #2CABE3;
+	}
+	#login a{
+		text-decoration: none;
+	}
+
+	/*Register*/
+	#register{
+		background-color: #fff;
+		border-left: 1px  solid #bababa; 
+		border-right: 1px  solid #bababa; 
+		border-bottom: 1px  solid #bababa; 
+		border-top:  3px solid #2CABE3;
+	}
+	#register a{
+		text-decoration: none;
+	}
+	/*recover*/
+	#recover{
+		background-color: #fff;
+		border-left: 1px  solid #bababa; 
+		border-right: 1px  solid #bababa; 
+		border-bottom: 1px  solid #bababa; 
+		border-top:  3px solid #2CABE3;
+	}
+	/*pages*/
+	#pages{
+		background-color: #fff;
+	}
+	/*contact*/
+	#contact{
+		background-color: #fff;
+		border-left: 1px  solid #bababa; 
+		border-right: 1px  solid #bababa; 
+		border-bottom: 1px  solid #bababa; 
+		border-top:  3px solid #2CABE3;
+	}
+	/*newpaste*/
+	#my-pastes{
+		margin-top: 3rem;
+		margin-bottom: 3rem;
+		padding-top: 1rem;
+		padding-bottom: 2rem;
+		background-color: #fff; 
+		border-top: 3px solid #2CABE3; 
+	}
+	#announcements{
+		margin-top: 1rem;
+		margin-bottom: 1rem;
+		padding-top: 1rem;
+		padding-bottom: 2rem;
+		background-color: #fff; 
+		border-top: 3px solid #42ba96; 
+	}
+	/*profile*/
+#my-profile{
+		margin-top: 3rem;
+		margin-bottom: 3rem;
+		padding-top: 1rem;
+		padding-bottom: 2rem;
+		background-color: #fff; 
+		border-top: 3px solid #2CABE3; 
+	}
+	/*profile-user-public*/
+	.urls-user{
+		max-width: 50px;
+	}
+	/*404*/
+	#title404{
+		font-size: 10rem;
+	}
+
+	.img-404{
+		max-width: 20rem;
+	}
